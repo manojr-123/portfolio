@@ -1,0 +1,6 @@
+{
+  "name": "Manoj — SOC Analyst Portfolio Demo",
+  "description": "Interactive 3D cybersecurity portfolio demo for Manoj, an aspiring SOC analyst, featuring a rotating Earth threat-network visualization, home lab case studies, credentials, and live GitHub repository sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
