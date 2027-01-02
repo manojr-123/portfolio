@@ -93,7 +93,7 @@ export default function ProjectModal({ project, onClose }: ProjectModalProps) {
               )}
 
               <p className="text-sm leading-relaxed text-slate-300">{project.description}</p>
-              <p className="mt-3 font-mono text-xs text-[#7DD3FC]">{project.environment}</p>
+              <p className="mt-3 font-mono text-xs accent-text">{project.environment}</p>
 
               <div className="mt-6 grid gap-6 border-t border-white/10 pt-6 sm:grid-cols-2">
                 <div>
@@ -101,7 +101,7 @@ export default function ProjectModal({ project, onClose }: ProjectModalProps) {
                   <ol className="mt-3 space-y-2.5 text-sm leading-relaxed text-slate-400">
                     {project.steps.map((step, i) => (
                       <li key={i} className="flex gap-2.5">
-                        <span className="font-mono text-xs text-[#38BDF8] tabular-nums">
+                        <span className="font-mono text-xs accent-text tabular-nums">
                           {String(i + 1).padStart(2, '0')}
                         </span>
                         <span>{step}</span>
@@ -133,7 +133,7 @@ export default function ProjectModal({ project, onClose }: ProjectModalProps) {
                     onClick={handleCopy}
                     className="inline-flex items-center gap-1.5 text-xs font-medium text-slate-300 transition-colors hover:text-white"
                   >
-                    {copied ? <Check className="h-3.5 w-3.5 text-[#38BDF8]" /> : <Copy className="h-3.5 w-3.5" />}
+                    {copied ? <Check className="h-3.5 w-3.5 accent-text" /> : <Copy className="h-3.5 w-3.5" />}
                     <span>{copied ? 'Copied' : 'Copy'}</span>
                   </button>
                 </div>
@@ -145,7 +145,7 @@ export default function ProjectModal({ project, onClose }: ProjectModalProps) {
 
             <div className="flex items-center justify-between gap-4 border-t border-white/10 px-6 py-4">
               <span className="text-xs text-slate-500">
-                {project.isDemo ? 'Template preview · ready for your real repo' : 'Live GitHub repository'}
+                {project.repoUrl ? 'Public GitHub repository' : 'SOC & network lab documentation'}
               </span>
               <div className="flex items-center gap-3">
                 {project.repoUrl && (

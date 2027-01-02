@@ -46,7 +46,7 @@ export default function CyberBackground() {
 
     const getAccentRgb = () => {
       const val = getComputedStyle(document.documentElement).getPropertyValue('--accent-rgb').trim();
-      return val || '59, 130, 246';
+      return val || '16, 185, 129';
     };
 
     const drawFrame = () => {
